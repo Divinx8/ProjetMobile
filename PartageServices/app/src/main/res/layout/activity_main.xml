@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Partage de Services"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#E91E63"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenue sur notre site de partage de services à la personne."
+        android:textAlignment="center"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnMesServices"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MES SERVICES"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnMesDemandes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MES DEMANDES"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnChercherService"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CHERCHER SERVICE"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnProposerService"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PROPOSER SERVICE"/>
+
+</LinearLayout>
